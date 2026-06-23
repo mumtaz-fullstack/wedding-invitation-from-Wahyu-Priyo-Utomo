@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- SEO Meta Tags -->
+  <title>Undangan Pernikahan Wahyu &amp; Iin - Vibe Invitation</title>
+  <meta name="description" content="Undangan Pernikahan Digital Resmi Wahyu Priyo Utomo dan Iin Rahmawati. Sabtu, 18 Juli 2026 di Pecangaan, Jepara.">
+  <meta name="keywords" content="Undangan Pernikahan, Wahyu dan Iin, Undangan Digital, Pecangaan, Jepara">
+  <meta name="author" content="Vibe Wedding Invitation">
+  
+  <!-- CSS Stylesheet -->
+  <link rel="stylesheet" href="index.css">
+</head>
+<body class="locked">
+
+  <!-- Background Layer -->
+  <div class="bg-overlay"></div>
+  <div class="bg-flowers"></div>
+
+  <!-- --- COVER OVERLAY (AMPLOP DIGITAL) --- -->
+  <div id="cover-overlay" class="cover-overlay">
+    <div class="cover-card">
+      <p class="cover-label" style="font-size: 0.9rem; letter-spacing: 3px; text-transform: uppercase; color: var(--color-text-secondary);">The Wedding of</p>
+      <h2 class="cover-subtitle">Wahyu &amp; Iin</h2>
+      
+      <p style="font-size: 0.95rem; color: var(--color-text-secondary); margin: 2rem 0; line-height: 1.6; max-width: 400px; margin-left: auto; margin-right: auto;">
+        Tanpa mengurangi rasa hormat, kami mengundang Bapak/Ibu/Saudara/i untuk menghadiri hari bahagia pernikahan kami.
+      </p>
+      
+      <button id="btn-buka" class="btn-primary">Buka Undangan</button>
+    </div>
+  </div>
+
+  <!-- --- FLOATING CONTROLLERS --- -->
+  <div id="floating-music" class="floating-music">
+    <svg class="music-icon" viewBox="0 0 24 24">
+      <path d="M12 3v10.55c-.59-.34-1.27-.55-2-.55-2.21 0-4 1.79-4 4s1.79 4 4 4 4-1.79 4-4V7h4V3h-6z"/>
+    </svg>
+  </div>
+
+  <nav id="floating-nav" class="floating-nav">
+    <a class="nav-item active" data-target="hero" id="nav-home">
+      <svg viewBox="0 0 24 24"><path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/></svg>
+      <span>Home</span>
+    </a>
+    <a class="nav-item" data-target="mempelai" id="nav-couple">
+      <svg viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+      <span>Mempelai</span>
+    </a>
+    <a class="nav-item" data-target="acara" id="nav-events">
+      <svg viewBox="0 0 24 24"><path d="M19 4h-1V2h-2v2H8V2H6v2H5c-1.11 0-1.99.9-1.99 2L3 20c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 16H5V10h14v10zm0-12H5V6h14v2z"/></svg>
+      <span>Acara</span>
+    </a>
+    <a class="nav-item" data-target="galeri" id="nav-gallery">
+      <svg viewBox="0 0 24 24"><path d="M21 19V5c0-1.1-.9-2-2-2H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2zM8.5 13.5l2.5 3.01L14.5 12l4.5 6H5l3.5-4.5z"/></svg>
+      <span>Galeri</span>
+    </a>
+    <a class="nav-item" data-target="hadiah" id="nav-gifts">
+      <svg viewBox="0 0 24 24"><path d="M20 6h-2.18c.11-.31.18-.65.18-1 0-1.66-1.34-3-3-3-1.05 0-1.96.54-2.5 1.35l-.5.67-.5-.68C10.96 2.54 10.05 2 9 2 7.34 2 6 3.34 6 5c0 .35.07.69.18 1H4c-1.11 0-1.99.89-1.99 2L2 19c0 1.11.89 2 2 2h16c1.11 0 2-.89 2-2V8c0-1.11-.89-2-2-2zm-5-2c.55 0 1 .45 1 1s-.45 1-1 1-1-.45-1-1 .45-1 1-1zM9 4c.55 0 1 .45 1 1s-.45 1-1 1-1-.45-1-1 .45-1 1-1zm11 15H4v-2h16v2zm0-5H4V8h5.08L7 10.83l1.41 1.41L12 8.66l3.59 3.58L17 10.83 14.92 8H20v6z"/></svg>
+      <span>Hadiah</span>
+    </a>
+    <a class="nav-item" data-target="rsvp" id="nav-wishes">
+      <svg viewBox="0 0 24 24"><path d="M20 2H4c-1.1 0-1.99.9-1.99 2L2 22l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zM6 9h12v2H6V9zm8 5H6v-2h8v2zm4-6H6V6h12v2z"/></svg>
+      <span>RSVP</span>
+    </a>
+  </nav>
+
+  <!-- --- MAIN CONTENT --- -->
+  <main>
+    
+    <!-- SECTION 1: HERO -->
+    <section id="hero">
+      <p class="hero-subtitle">The Wedding of</p>
+      <h1 class="hero-title">Wahyu &amp; Iin</h1>
+      <p class="hero-date">Sabtu, 18 Juli 2026</p>
+      <div class="ornament">✿</div>
+      <p style="font-style: italic; color: var(--color-text-secondary); max-width: 400px; margin: 0 auto;">"Dan di antara tanda-tanda (kebesaran)-Nya ialah Dia menciptakan pasangan-pasangan untukmu dari jenismu sendiri, agar kamu cenderung dan merasa tenteram kepadanya..."</p>
+    </section>
+
+    <!-- SECTION 2: MEMPELAI -->
+    <section id="mempelai">
+      <h2 class="section-title">Mempelai</h2>
+      <p style="text-align: center; color: var(--color-text-secondary); margin-bottom: 3rem;">Dengan memohon rahmat dan ridho Allah SWT, kami bermaksud mengundang Bapak/Ibu/Saudara/i ke acara pernikahan kami:</p>
+      
+      <div class="couple-container">
+        <div class="mempelai-card combined-card">
+          <div class="combined-img-wrapper">
+            <img src="assets/images/couple.jpg" alt="Wahyu &amp; Iin" class="combined-img">
+          </div>
+          <div class="couple-profiles">
+            <div class="profile-item">
+              <h3 class="mempelai-name">Wahyu Priyo Utomo</h3>
+              <p class="mempelai-parents">Putra kedua dari:<br><strong>Bpk. Muqorrobin</strong> &amp; <strong>Ibu Juwariyah</strong></p>
+              <p class="mempelai-address">Gerdu, RT 06 / RW 01, Pecangaan, Jepara</p>
+            </div>
+            
+            <div class="ampersand-divider">&amp;</div>
+            
+            <div class="profile-item">
+              <h3 class="mempelai-name">Iin Rahmawati</h3>
+              <p class="mempelai-parents">Putri pertama dari:<br><strong>Bpk. Mundoif</strong> &amp; <strong>Ibu Kartumi</strong></p>
+              <p class="mempelai-address">Kaliombo, RT 05 / RW 01, Pecangaan, Jepara</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: ACARA -->
+    <section id="acara">
+      <h2 class="section-title">Detail Acara</h2>
+      <div class="event-grid">
+        <!-- Akad Nikah -->
+        <div class="event-card">
+          <h3 class="event-title">Akad Nikah</h3>
+          <ul class="event-details">
+            <li>
+              <svg class="event-icon" viewBox="0 0 24 24"><path d="M19 3h-1V1h-2v2H8V1H6v2H5c-1.11 0-2 .9-2 2v14c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm0 16H5V8h14v11z"/></svg>
+              <span>Sabtu, 18 Juli 2026</span>
+            </li>
+            <li>
+              <svg class="event-icon" viewBox="0 0 24 24"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67z"/></svg>
+              <span>Pukul 10:00 WIB</span>
+            </li>
+            <li>
+              <svg class="event-icon" viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+              <span>Gerdu, Pecangaan, Jepara</span>
+            </li>
+          </ul>
+          <div class="event-actions">
+            <a href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Akad+Nikah+Wahyu+%26+Iin&dates=20260718T030000Z/20260718T050000Z&details=Pernikahan+Wahyu+Priyo+Utomo+%26+Iin+Rahmawati&location=Gerdu,+Pecangaan,+Jepara" target="_blank" class="btn-secondary" style="text-decoration:none; display:inline-block; line-height:2.2;">Ingatkan Kalender</a>
+          </div>
+        </div>
+
+        <!-- Resepsi Pernikahan -->
+        <div class="event-card">
+          <h3 class="event-title">Resepsi Pernikahan</h3>
+          <ul class="event-details">
+            <li>
+              <svg class="event-icon" viewBox="0 0 24 24"><path d="M19 3h-1V1h-2v2H8V1H6v2H5c-1.11 0-2 .9-2 2v14c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm0 16H5V8h14v11z"/></svg>
+              <span>Sabtu, 18 Juli 2026</span>
+            </li>
+            <li>
+              <svg class="event-icon" viewBox="0 0 24 24"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67z"/></svg>
+              <span>Pukul 13:00 WIB</span>
+            </li>
+            <li>
+              <svg class="event-icon" viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+              <span>Gerdu, Pecangaan, Jepara</span>
+            </li>
+          </ul>
+          <div class="event-actions">
+            <a href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Resepsi+Pernikahan+Wahyu+%26+Iin&dates=20260718T060000Z/20260718T090000Z&details=Pernikahan+Wahyu+Priyo+Utomo+%26+Iin+Rahmawati&location=Gerdu,+Pecangaan,+Jepara" target="_blank" class="btn-secondary" style="text-decoration:none; display:inline-block; line-height:2.2;">Ingatkan Kalender</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Lokasi Maps -->
+      <div style="margin-top: 3rem; text-align: center;">
+        <h3 class="event-title" style="font-size:1.3rem;">Lokasi Acara</h3>
+        <p style="color:var(--color-text-secondary); margin-bottom:1.5rem;">Gerdu, Kec. Pecangaan, Kabupaten Jepara, Jawa Tengah 59462</p>
+        <a href="https://maps.google.com/?q=7MFH%2BJQG%2C+Gerdu%2C+Kec.+Pecangaan%2C+Kabupaten+Jepara%2C+Jawa+Tengah+59462" target="_blank" class="btn-primary" style="text-decoration:none; display:inline-block; padding:0.9rem 2.5rem;">Petunjuk Google Maps</a>
+      </div>
+    </section>
+
+    <!-- SECTION 4: GALERI -->
+    <section id="galeri">
+      <h2 class="section-title">Galeri Kebahagiaan</h2>
+      <div class="gallery-grid">
+        <div class="gallery-item">
+          <img src="assets/images/pre_1.jpg" alt="Foto Prewedding Wahyu &amp; Iin 1">
+        </div>
+        <div class="gallery-item">
+          <img src="assets/images/pre_2.jpg" alt="Foto Prewedding Wahyu &amp; Iin 2">
+        </div>
+        <div class="gallery-item">
+          <img src="assets/images/pre_3.jpg" alt="Foto Prewedding Wahyu &amp; Iin 3">
+        </div>
+        <div class="gallery-item">
+          <img src="assets/images/pre_4.jpg" alt="Foto Prewedding Wahyu &amp; Iin 4">
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5: HADIAH -->
+    <section id="hadiah">
+      <h2 class="section-title">Kado Digital</h2>
+      <p class="gift-intro">Bagi keluarga dan kerabat yang ingin memberikan tanda kasih untuk kami, dapat mengirimkannya melalui rekening berikut:</p>
+      
+      <div class="gift-card">
+        <div class="bank-logo">BANK BRI</div>
+        <p class="acc-num" id="acc-num-1">5895 0104 2320 531</p>
+        <p class="acc-name">WAHYU PRIYO UTOMO</p>
+        <button class="btn-secondary btn-copy" data-copy="589501042320531" id="btn-copy-1">Salin No. Rekening</button>
+      </div>
+
+      <div class="gift-card">
+        <div class="bank-logo">DANA</div>
+        <p class="acc-num" id="acc-num-2">082236900383</p>
+        <p class="acc-name">WAHYU PRIYO UTOMO</p>
+        <button class="btn-secondary btn-copy" data-copy="082236900383" id="btn-copy-2">Salin No. HP Dana</button>
+      </div>
+
+      <!-- QRIS Gift Card -->
+      <div class="gift-card">
+        <div class="bank-logo">QRIS GPN</div>
+        <p class="acc-name" style="margin-bottom: 1.2rem;">WAHYU PRIYO UTOMO</p>
+        <div class="qris-wrapper">
+          <img src="assets/images/qris.jpg" alt="QRIS Wahyu Priyo Utomo" class="qris-img">
+        </div>
+        <p style="font-size: 0.8rem; color: var(--color-text-secondary); margin-top: 1.2rem;">Pindai barcode di atas melalui e-wallet atau mobile banking Anda</p>
+      </div>
+
+      <!-- Alamat Pengiriman Hadiah Fisik -->
+      <div class="gift-card">
+        <h3 class="event-title" style="font-size: 1.2rem; margin-bottom: 0.5rem;">Kirim Hadiah Fisik</h3>
+        <p style="color: var(--color-text-secondary); font-size: 0.9rem; margin-bottom: 1.2rem; line-height: 1.5;">
+          Alamat Pengiriman:<br>
+          <strong>Kediaman Mempelai Putra (Wahyu)</strong><br>
+          Gerdu, RT 06/ RW 01, Pecangaan, Jepara, Jawa Tengah 59462
+        </p>
+        <button class="btn-secondary btn-copy" data-copy="Gerdu, RT 06/ RW 01, Pecangaan, Jepara, Jawa Tengah 59462" id="btn-copy-addr">Salin Alamat Kirim</button>
+      </div>
+    </section>
+
+    <!-- SECTION 6: RSVP & BUKU TAMU -->
+    <section id="rsvp">
+      <h2 class="section-title">RSVP &amp; Buku Ucapan</h2>
+      <p style="text-align: center; color: var(--color-text-secondary); margin-bottom: 2rem;">Silakan konfirmasi kehadiran Anda dan berikan pesan doa restu untuk kami:</p>
+      
+      <form id="rsvp-form" class="rsvp-form">
+        <div class="form-group">
+          <label for="form-name">Nama Tamu</label>
+          <input type="text" id="form-name" required placeholder="Masukkan Nama Anda">
+        </div>
+        
+        <div class="form-group">
+          <label for="form-status">Konfirmasi Kehadiran</label>
+          <select id="form-status">
+            <option value="hadir">Hadir</option>
+            <option value="tidak">Tidak Hadir</option>
+            <option value="ragu">Masih Ragu</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="form-message">Pesan / Doa Restu</label>
+          <textarea id="form-message" rows="4" required placeholder="Tuliskan ucapan selamat &amp; doa restu Anda"></textarea>
+        </div>
+
+        <button type="submit" id="btn-submit" class="btn-primary" style="margin-top: 0.5rem; width: 100%;">Kirim Ucapan</button>
+      </form>
+
+      <!-- Wishes Board (Papan Ucapan) -->
+      <div class="wishes-board">
+        <h3 class="wishes-board-title">Doa Restu &amp; Ucapan Tamu</h3>
+        <div id="wishes-list" class="wishes-list">
+          <!-- Wishes elements are injected by JavaScript -->
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+      <div class="footer-couple">Wahyu &amp; Iin</div>
+      <p>Terima kasih atas doa restu Anda</p>
+      <p style="margin-top: 1.5rem; font-size: 0.75rem; opacity: 0.5;">&copy; 2026 Vibe Invitation. All Rights Reserved.</p>
+    </footer>
+
+  </main>
+
+  <!-- --- AUDIO MUSIC CONTAINER --- -->
+  <audio id="bg-music" loop>
+    <source src="assets/music/backsound.mp3" type="audio/mpeg">
+    Browser Anda tidak mendukung elemen audio.
+  </audio>
+
+  <!-- --- COPY TOAST NOTIFICATION --- -->
+  <div id="toast" class="toast">Berhasil disalin ke clipboard!</div>
+
+  <!-- --- LIGHTBOX POPUP --- -->
+  <div id="lightbox" class="lightbox">
+    <button id="lightbox-close" class="lightbox-close">&times;</button>
+    <img id="lightbox-img" class="lightbox-content" src="" alt="Zoomed view">
+  </div>
+
+  <!-- JS Logic -->
+  <script src="app.js"></script>
+</body>
+</html>

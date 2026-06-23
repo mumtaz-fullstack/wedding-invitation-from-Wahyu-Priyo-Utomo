@@ -1,0 +1,163 @@
+# Product Requirement Document (PRD): Vibe Wedding Invitation (Undangan Digital Premium)
+
+## 📌 Deskripsi Proyek
+**Vibe Wedding Invitation** adalah platform undangan pernikahan digital berbasis web yang berfokus pada **premium user experience, dynamic visuals, dan seamless customization**. Platform ini memungkinkan calon pengantin untuk membagikan momen bahagia mereka secara elegan melalui desain berbasis *mobile-first* yang sarat dengan animasi mikro, transisi *glassmorphism* halus, dan interaksi personal untuk setiap tamu undangan.
+
+Fokus utama produk ini adalah menciptakan kesan pertama yang "Mewah, Personal, dan Hidup" bagi para tamu undangan.
+
+---
+
+## 🎯 Target & Filosofi Desain
+*   **Platform**: Web (*Mobile-first* dengan responsivitas desktop yang sangat optimal).
+*   **Aesthetics**: 
+    *   **Modern Premium**: Perpaduan Serif klasik (seperti *Playfair Display* atau *Cinzel*) dengan Sans-Serif modern (*Inter* atau *Outfit*).
+    *   **Interactive Motion**: Efek parallax, transisi *fade-in-up* saat scroll, tombol mengambang yang responsif, dan *particle effects* bertema pernikahan (seperti kelopak bunga yang berguguran lembut).
+    *   **Elegant Color Schemes**: Warna-warna hangat dan premium seperti *Warm Champagne*, *Rose Gold*, *Deep Emerald*, atau *Classic Navy* dengan sentuhan aksen emas (*Gold Leaf*).
+*   **Personalization**: Setiap tautan undangan unik akan menampilkan nama tamu secara dinamis di halaman depan (misalnya: `/undangan?to=Nama+Tamu`).
+*   **Data Persistence**: REST API minimalis / Local Storage untuk menyimpan RSVP dan Buku Tamu (*Guestbook*).
+
+---
+
+## 📝 Data Konten Undangan (Spesifikasi Konten Riil)
+
+### 1. Data Mempelai (Tema Jawa)
+*   **Mempelai Putra**:
+    *   Nama Lengkap: **Wahyu Priyo Utomo**
+    *   Nama Orang Tua: **Bpk. Muqorrobin** & **Ibu Juwariyah**
+    *   Alamat Asal: **Gerdu, RT 06/ RW 01, Pecangaan, Jepara**
+*   **Mempelai Putri**:
+    *   Nama Lengkap: **Iin Rahmawati**
+    *   Nama Orang Tua: **Bpk. Mundoif** & **Ibu Kartumi**
+    *   Alamat Asal: **Kaliombo, RT 05/ RW 01, Pecangaan, Jepara**
+*   **Visual Utama**: Foto Mempelai berpasangan mengenakan pakaian adat Jawa tradisional (`assets/images/couple.jpg`).
+
+### 2. Jadwal & Susunan Acara
+*   **Hari & Tanggal**: Sabtu, 18 Juli 2026
+*   **Akad Nikah**:
+    *   Waktu: **Pukul 10.00 WIB**
+    *   Lokasi: Kediaman Mempelai / Gerdu, Pecangaan, Jepara (Sesuai Google Maps)
+*   **Resepsi Pernikahan**:
+    *   Waktu: **Pukul 13.00 WIB**
+    *   Lokasi: Kediaman Mempelai / Gerdu, Pecangaan, Jepara (Sesuai Google Maps)
+
+### 3. Integrasi Peta & Lokasi
+*   **Alamat Google Maps**: `7MFH+JQG, Gerdu, Kec. Pecangaan, Kabupaten Jepara, Jawa Tengah 59462`
+*   **Link Maps / Plus Code**: `7MFH+JQG` (Pecangaan, Jepara)
+
+---
+
+## ⚡ Fitur Utama (MVP / V1)
+
+### 1. Dynamic Cover (Halaman Sampul Interaktif)
+*   **Undangan Umum**: Pesan penyambut bernada general (tidak menampilkan nama tamu dinamis per individu secara spesifik).
+*   **Opening Animation**: Amplop digital beranimasi 3D/2D yang terbuka saat diklik, diikuti transisi *fade-out* amplop dan membuka halaman undangan utama secara vertikal.
+*   **Auto-play Music**: Lagu latar (backsound) Gamelan Jawa Instrumental otomatis terputar dengan transisi volume naik secara halus (*fade-in audio*) setelah tombol "Buka Undangan" diklik.
+
+### 2. Floating Controller (Kontrol Melayang)
+*   **Music Controller**: Tombol piringan hitam berputar melayang di sudut layar untuk memutar/menjeda musik latar Jawa.
+*   **Quick Navigation Menu**: Menu navigasi ikonik melayang di bagian bawah layar untuk melompat langsung ke bagian tertentu:
+    *   Beranda / Profil
+    *   Acara / Lokasi
+    *   Galeri Foto
+    *   RSVP & Buku Tamu
+
+### 3. Profile Section (Mempelai Berpasangan - Tema Jawa)
+*   Visualisasi foto mempelai berpasangan secara anggun (`assets/images/couple.jpg`) dengan bingkai persegi melengkung bertema *glassmorphism* dan aksen dekorasi batik Jawa.
+*   Informasi nama lengkap, nama orang tua, serta alamat dari masing-masing mempelai.
+
+### 4. Event Details (Detail Acara)
+*   **Event Card (Akad & Resepsi)**: Informasi waktu, tanggal, dan tempat acara yang terstruktur dengan rapi.
+*   **Add to Calendar**: Integrasi tombol untuk langsung menambahkan acara pernikahan ke Google Calendar atau Apple Calendar.
+*   **Interactive Maps**: Integrasi Google Maps API atau tombol pintas langsung menuju lokasi `7MFH+JQG, Gerdu` di Google Maps.
+
+### 5. Gallery
+*   **Photo Gallery**: Slider foto bertipe carousel modern dan grid gambar yang bisa diklik untuk memperbesar gambar (*lightbox mode*).
+
+### 6. Digital Gift & Angpao (Hadiah Digital & QRIS)
+*   **Bank BRI**: No. Rekening **5895 0104 2320 531** a.n. **Wahyu Priyo Utomo**.
+*   **E-Wallet DANA**: No. Handphone **082236900383** a.n. **Wahyu Priyo Utomo**.
+*   **Barcode QRIS**: QRIS code berlogo GPN a.n. **Wahyu Priyo Utomo** (`assets/images/qris.jpg`).
+*   **Copy to Clipboard**: Tombol sekali klik untuk menyalin nomor rekening secara praktis guna menghindari salah ketik.
+*   **Address Shipping**: Opsi menampilkan alamat pengiriman fisik untuk kirim kado fisik ke alamat Gerdu, RT 06/ RW 01, Pecangaan, Jepara.
+
+### 7. Real-Time RSVP & Guestbook (Formulir RSVP & Ucapan)
+*   **RSVP Form**: Input nama tamu, status kehadiran (Hadir/Tidak Hadir/Masih Ragu), dan ucapan selamat.
+*   **Live Wishes Board**: Papan ucapan virtual di mana ucapan yang dikirimkan tamu langsung tampil di bawah form dalam bentuk gelembung chat bertema premium, lengkap dengan tanda kehadiran tamu tersebut.
+
+---
+
+## ⚙️ Spesifikasi Teknis & Kebutuhan Data
+
+### A. Struktur Data (JSON Schema)
+Untuk mendukung sifat dinamis dan portabilitas undangan, data konfigurasi undangan disimpan dalam format JSON:
+
+```json
+{
+  "weddingId": "wahyu-iin-wedding",
+  "musicUrl": "assets/music/backsound.mp3",
+  "theme": "Javanese Traditional",
+  "couple": {
+    "groom": {
+      "name": "Wahyu Priyo Utomo",
+      "address": "Gerdu, RT 06/ RW 01, Pecangaan, Jepara",
+      "father": "Bpk. Muqorrobin",
+      "mother": "Ibu Juwariyah"
+    },
+    "bride": {
+      "name": "Iin Rahmawati",
+      "address": "Kaliombo, RT 05/ RW 01, Pecangaan, Jepara",
+      "father": "Bpk. Mundoif",
+      "mother": "Ibu Kartumi"
+    },
+    "combinedPhoto": "assets/images/couple.jpg"
+  },
+  "gifts": [
+    {
+      "provider": "BRI",
+      "accountNumber": "589501042320531",
+      "accountName": "Wahyu Priyo Utomo"
+    },
+    {
+      "provider": "DANA",
+      "accountNumber": "082236900383",
+      "accountName": "Wahyu Priyo Utomo"
+    },
+    {
+      "provider": "QRIS",
+      "qrImage": "assets/images/qris.jpg",
+      "accountName": "Wahyu Priyo Utomo"
+    }
+  ],
+  "events": [
+    {
+      "title": "Akad Nikah",
+      "date": "2026-07-18",
+      "time": "10:00 WIB",
+      "locationName": "Gerdu, Pecangaan, Jepara",
+      "mapUrl": "https://maps.google.com/?q=7MFH%2BJQG%2C+Gerdu%2C+Kec.+Pecangaan%2C+Kabupaten+Jepara%2C+Jawa+Tengah+59462"
+    },
+    {
+      "title": "Resepsi Pernikahan",
+      "date": "2026-07-18",
+      "time": "13:00 WIB",
+      "locationName": "Gerdu, Pecangaan, Jepara",
+      "mapUrl": "https://maps.google.com/?q=7MFH%2BJQG%2C+Gerdu%2C+Kec.+Pecangaan%2C+Kabupaten+Jepara%2C+Jawa+Tengah+59462"
+    }
+  ]
+}
+```
+
+### B. Animasi & Interaksi (*Micro-interactions*)
+1.  **Framer Motion / Vanilla CSS Animations**:
+    *   Efek melayang pada amplop penutup.
+    *   Animasi *reveal on scroll* dengan library minimalis (seperti Intersection Observer API).
+    *   Transisi halus antar section.
+2.  **Audio Fade-In/Out**:
+    *   Saat amplop diklik, volume musik secara bertahap naik dari 0 ke 1 selama 1.5 detik untuk menghindari lonjakan suara mendadak.
+
+---
+
+## ⏳ Out of Scope (Ditunda ke V2)
+*   **Custom Domain**: Pendaftaran domain kustom langsung dari panel admin mempelai (misal: `arisdannanda.com`).
+*   **WhatsApp RSVP Blast**: Integrasi otomatis dengan WhatsApp gateway untuk mengirim undangan secara massal beserta tautan personal tamu.
+*   **E-Invitation Card Generator**: Generator gambar vertikal otomatis untuk dibagikan sebagai poster/gambar di Instagram Stories.
