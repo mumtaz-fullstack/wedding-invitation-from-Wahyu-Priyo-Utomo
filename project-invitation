@@ -35,14 +35,14 @@ Fokus utama produk ini adalah menciptakan kesan pertama yang "Mewah, Personal, d
 *   **Hari & Tanggal**: Sabtu, 18 Juli 2026
 *   **Akad Nikah**:
     *   Waktu: **Pukul 10.00 WIB**
-    *   Lokasi: Kediaman Mempelai / Gerdu, Pecangaan, Jepara (Sesuai Google Maps)
+    *   Lokasi: Kediaman Mempelai / Kaliombo, Pecangaan, Jepara (Sesuai Google Maps)
 *   **Resepsi Pernikahan**:
     *   Waktu: **Pukul 13.00 WIB**
-    *   Lokasi: Kediaman Mempelai / Gerdu, Pecangaan, Jepara (Sesuai Google Maps)
+    *   Lokasi: Kediaman Mempelai / Kaliombo, Pecangaan, Jepara (Sesuai Google Maps)
 
 ### 3. Integrasi Peta & Lokasi
-*   **Alamat Google Maps**: `7MFH+JQG, Gerdu, Kec. Pecangaan, Kabupaten Jepara, Jawa Tengah 59462`
-*   **Link Maps / Plus Code**: `7MFH+JQG` (Pecangaan, Jepara)
+*   **Alamat Google Maps**: `7MMH+C96 Kaliombo, Kabupaten Jepara, Jawa Tengah`
+*   **Link Maps / Plus Code**: `7MMH+C96` (Kaliombo, Jepara)
 
 ---
 
@@ -133,15 +133,15 @@ Untuk mendukung sifat dinamis dan portabilitas undangan, data konfigurasi undang
       "title": "Akad Nikah",
       "date": "2026-07-18",
       "time": "10:00 WIB",
-      "locationName": "Gerdu, Pecangaan, Jepara",
-      "mapUrl": "https://maps.google.com/?q=7MFH%2BJQG%2C+Gerdu%2C+Kec.+Pecangaan%2C+Kabupaten+Jepara%2C+Jawa+Tengah+59462"
+      "locationName": "Kaliombo, Pecangaan, Jepara",
+      "mapUrl": "https://maps.google.com/?q=7MMH%2BC96%2C+Kaliombo%2C+Kec.+Pecangaan%2C+Kabupaten+Jepara%2C+Jawa+Tengah"
     },
     {
       "title": "Resepsi Pernikahan",
       "date": "2026-07-18",
-      "time": "13:00 WIB",
-      "locationName": "Gerdu, Pecangaan, Jepara",
-      "mapUrl": "https://maps.google.com/?q=7MFH%2BJQG%2C+Gerdu%2C+Kec.+Pecangaan%2C+Kabupaten+Jepara%2C+Jawa+Tengah+59462"
+      "time": "bebas",
+      "locationName": "Kaliombo, Pecangaan, Jepara",
+      "mapUrl": "https://maps.google.com/?q=7MMH%2BC96%2C+Kaliombo%2C+Kec.+Pecangaan%2C+Kabupaten+Jepara%2C+Jawa+Tengah"
     }
   ]
 }
