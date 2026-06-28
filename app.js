@@ -1,4 +1,17 @@
 document.addEventListener('DOMContentLoaded', () => {
+  /* --- URL PARAMETER: Guest Name (?to=NamaTamu) --- */
+  const urlParams = new URLSearchParams(window.location.search);
+  const guestName = urlParams.get('to');
+  
+  if (guestName) {
+    const guestSection = document.getElementById('guest-section');
+    const guestNameEl = document.getElementById('guest-name');
+    if (guestSection && guestNameEl) {
+      guestNameEl.textContent = guestName;
+      guestSection.style.display = 'block';
+    }
+  }
+
   /* --- COVER TRANSITION & MUSIC PLAY --- */
   const btnBuka = document.getElementById('btn-buka');
   const coverOverlay = document.getElementById('cover-overlay');
